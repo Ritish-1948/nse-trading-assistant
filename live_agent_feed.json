@@ -1,6 +1,6 @@
 {
   "agent_feed_version": "1.0",
-  "generated_at_ist": "2026-12-24 17:10:34 IST",
+  "generated_at_ist": "2026-12-25 10:01:01 IST",
   "source_mode": "DIRECT_YFINANCE_LIVE_POLLING (Zero CSV)",
   "index_benchmark": {
     "symbol": "^NSEI",
@@ -17,8 +17,8 @@
       "as_of_date": "2026-12-24",
       "action_signal": "WAIT (No Trade)",
       "gatekeeper_passed": false,
-      "ml_win_probability": 0.5971,
-      "ml_win_probability_pct": 59.71,
+      "ml_win_probability": 0.5973,
+      "ml_win_probability_pct": 59.73,
       "entry_price": 4220.0,
       "stop_loss_price": 4146.56,
       "target_price": 4366.89,
@@ -37,12 +37,12 @@
       "ema_20": 4204.94,
       "ema_50": 4098.51,
       "ema_200": 3961.83,
-      "oos_roc_auc": 0.4317,
-      "oos_precision_at_60_pct": 23.08,
-      "oos_profit_factor_at_60": 0.6,
-      "oos_expectancy_r_at_60": -0.31,
+      "oos_roc_auc": 0.4343,
+      "oos_precision_at_60_pct": 25.0,
+      "oos_profit_factor_at_60": 0.67,
+      "oos_expectancy_r_at_60": -0.25,
       "gatekeeper_reasons": [
-        "ML Win Probability (59.71%) is below the strict 60% gatekeeper threshold."
+        "ML Win Probability (59.73%) is below the strict 60% gatekeeper threshold."
       ]
     },
     {
@@ -50,8 +50,8 @@
       "as_of_date": "2026-12-24",
       "action_signal": "WAIT (No Trade)",
       "gatekeeper_passed": false,
-      "ml_win_probability": 0.5101,
-      "ml_win_probability_pct": 51.01,
+      "ml_win_probability": 0.5218,
+      "ml_win_probability_pct": 52.18,
       "entry_price": 1228.8,
       "stop_loss_price": 1204.56,
       "target_price": 1277.28,
@@ -70,46 +70,13 @@
       "ema_20": 1277.23,
       "ema_50": 1285.49,
       "ema_200": 1310.39,
-      "oos_roc_auc": 0.489,
-      "oos_precision_at_60_pct": 23.33,
-      "oos_profit_factor_at_60": 0.8,
-      "oos_expectancy_r_at_60": -0.13,
+      "oos_roc_auc": 0.4854,
+      "oos_precision_at_60_pct": 23.44,
+      "oos_profit_factor_at_60": 0.79,
+      "oos_expectancy_r_at_60": -0.14,
       "gatekeeper_reasons": [
         "Regime Filter Blocked: Long breakouts blocked: RELIANCE.NS is in a Strong Downtrend. RELIANCE.NS is aligned for short/defensive positioning.",
-        "ML Win Probability (51.01%) is below the strict 60% gatekeeper threshold."
-      ]
-    },
-    {
-      "ticker": "SBIN.NS",
-      "as_of_date": "2026-12-24",
-      "action_signal": "WAIT (No Trade)",
-      "gatekeeper_passed": false,
-      "ml_win_probability": 0.4432,
-      "ml_win_probability_pct": 44.32,
-      "entry_price": 1092.0,
-      "stop_loss_price": 1068.04,
-      "target_price": 1139.91,
-      "atr_14": 23.96,
-      "risk_per_share": 23.96,
-      "reward_per_share": 47.91,
-      "risk_reward_ratio": 2.0,
-      "recommended_shares": 0,
-      "position_notional_value": 0.0,
-      "max_capital_at_risk": 1000.0,
-      "stock_regime": "Strong Uptrend",
-      "stock_adx_14": 29.31,
-      "index_regime": "Strong Uptrend",
-      "index_adx_14": 26.24,
-      "rsi_14": 48.4,
-      "ema_20": 1102.43,
-      "ema_50": 1077.34,
-      "ema_200": 1026.36,
-      "oos_roc_auc": 0.6476,
-      "oos_precision_at_60_pct": 53.33,
-      "oos_profit_factor_at_60": 2.82,
-      "oos_expectancy_r_at_60": 0.73,
-      "gatekeeper_reasons": [
-        "ML Win Probability (44.32%) is below the strict 60% gatekeeper threshold."
+        "ML Win Probability (52.18%) is below the strict 60% gatekeeper threshold."
       ]
     },
     {
@@ -117,8 +84,8 @@
       "as_of_date": "2026-12-24",
       "action_signal": "WAIT (No Trade)",
       "gatekeeper_passed": false,
-      "ml_win_probability": 0.4112,
-      "ml_win_probability_pct": 41.12,
+      "ml_win_probability": 0.4195,
+      "ml_win_probability_pct": 41.95,
       "entry_price": 1940.0,
       "stop_loss_price": 1896.8,
       "target_price": 2026.4,
@@ -137,13 +104,46 @@
       "ema_20": 2021.49,
       "ema_50": 2007.59,
       "ema_200": 1931.43,
-      "oos_roc_auc": 0.5219,
-      "oos_precision_at_60_pct": 25.93,
-      "oos_profit_factor_at_60": 0.8,
-      "oos_expectancy_r_at_60": -0.14,
+      "oos_roc_auc": 0.5257,
+      "oos_precision_at_60_pct": 26.53,
+      "oos_profit_factor_at_60": 0.83,
+      "oos_expectancy_r_at_60": -0.11,
       "gatekeeper_reasons": [
         "Regime Filter Blocked: Breakout Buy blocked \u2014 BHARTIARTL.NS regime is Sideways / Choppy (ADX=20.4).",
-        "ML Win Probability (41.12%) is below the strict 60% gatekeeper threshold."
+        "ML Win Probability (41.95%) is below the strict 60% gatekeeper threshold."
+      ]
+    },
+    {
+      "ticker": "SBIN.NS",
+      "as_of_date": "2026-12-24",
+      "action_signal": "WAIT (No Trade)",
+      "gatekeeper_passed": false,
+      "ml_win_probability": 0.384,
+      "ml_win_probability_pct": 38.4,
+      "entry_price": 1092.0,
+      "stop_loss_price": 1068.04,
+      "target_price": 1139.91,
+      "atr_14": 23.96,
+      "risk_per_share": 23.96,
+      "reward_per_share": 47.91,
+      "risk_reward_ratio": 2.0,
+      "recommended_shares": 0,
+      "position_notional_value": 0.0,
+      "max_capital_at_risk": 1000.0,
+      "stock_regime": "Strong Uptrend",
+      "stock_adx_14": 29.31,
+      "index_regime": "Strong Uptrend",
+      "index_adx_14": 26.24,
+      "rsi_14": 48.4,
+      "ema_20": 1102.43,
+      "ema_50": 1077.34,
+      "ema_200": 1026.36,
+      "oos_roc_auc": 0.6604,
+      "oos_precision_at_60_pct": 58.82,
+      "oos_profit_factor_at_60": 4.46,
+      "oos_expectancy_r_at_60": 1.02,
+      "gatekeeper_reasons": [
+        "ML Win Probability (38.40%) is below the strict 60% gatekeeper threshold."
       ]
     },
     {
@@ -151,8 +151,8 @@
       "as_of_date": "2026-12-24",
       "action_signal": "WAIT (No Trade)",
       "gatekeeper_passed": false,
-      "ml_win_probability": 0.2296,
-      "ml_win_probability_pct": 22.96,
+      "ml_win_probability": 0.2392,
+      "ml_win_probability_pct": 23.92,
       "entry_price": 1083.5,
       "stop_loss_price": 1050.63,
       "target_price": 1149.23,
@@ -177,7 +177,7 @@
       "oos_expectancy_r_at_60": 0.62,
       "gatekeeper_reasons": [
         "Regime Filter Blocked: Breakout Buy blocked \u2014 INFY.NS regime is Sideways / Choppy (ADX=18.4).",
-        "ML Win Probability (22.96%) is below the strict 60% gatekeeper threshold."
+        "ML Win Probability (23.92%) is below the strict 60% gatekeeper threshold."
       ]
     },
     {
@@ -252,8 +252,8 @@
       "as_of_date": "2026-12-24",
       "action_signal": "WAIT (No Trade)",
       "gatekeeper_passed": false,
-      "ml_win_probability": 0.137,
-      "ml_win_probability_pct": 13.7,
+      "ml_win_probability": 0.1425,
+      "ml_win_probability_pct": 14.25,
       "entry_price": 1630.0,
       "stop_loss_price": 1599.68,
       "target_price": 1690.63,
@@ -272,12 +272,12 @@
       "ema_20": 1631.53,
       "ema_50": 1568.6,
       "ema_200": 1437.65,
-      "oos_roc_auc": 0.58,
+      "oos_roc_auc": 0.5801,
       "oos_precision_at_60_pct": 43.84,
       "oos_profit_factor_at_60": 1.7,
       "oos_expectancy_r_at_60": 0.37,
       "gatekeeper_reasons": [
-        "ML Win Probability (13.70%) is below the strict 60% gatekeeper threshold."
+        "ML Win Probability (14.25%) is below the strict 60% gatekeeper threshold."
       ]
     }
   ]
